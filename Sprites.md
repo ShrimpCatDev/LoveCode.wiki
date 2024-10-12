@@ -23,3 +23,8 @@ Moves a sprite using the keyboard (no controller support yet :P)
 * vx, vy - the speed to move the sprite (in pixels)
 * index - the index of the sprite if there are multiple sprites in the variable (leave blank if you want to just use the newest sprite created within that variable)
 
+# setSpritePosition(var,x,y,index)
+* var - the table where the sprite to be moved is
+* x,y - the position to move the sprite
+* index - the index of the sprite if there are multiple sprites in the variable (leave blank if you want to just use the newest sprite created within that variable)
+
